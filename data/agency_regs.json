@@ -1,0 +1,78 @@
+{
+  "regs": [
+    {
+      "id": "winter_bear_advisory",
+      "title": "Winter Advisory",
+      "body": "Students expressing favorable opinions regarding bears are not to be trained during months where bears hibernate. This is for the bears' sake. And yours.",
+      "active_months": [12, 1, 2],
+      "mechanical": true,
+      "trigger": "likes_bears",
+      "arrives_month": 4,
+      "effect": "block_scheduling"
+    },
+    {
+      "id": "kevin_documentation_requirement",
+      "title": "Documentation Advisory",
+      "body": "Students named 'Kevin' require additional documentation. No further explanation is provided.",
+      "active_months": "all",
+      "mechanical": true,
+      "trigger": "named_kevin",
+      "arrives_month": 4,
+      "effect": "block_graduation_until_filed"
+    },
+    {
+      "id": "full_moon_directive",
+      "title": "Full Moon Directive",
+      "body": "No solo flights are to be conducted during a full moon. Werewolf Liability Insurance remains pending legislative approval.",
+      "active_months": "all",
+      "mechanical": false,
+      "trigger": null,
+      "arrives_month": null,
+      "effect": null
+    },
+    {
+      "id": "tuesday_protocol",
+      "title": "Tuesday Protocol",
+      "body": "All pre-flight briefings on Tuesdays must contain a haiku. 5-7-5 format. The Agency has a rubric.",
+      "active_months": "all",
+      "mechanical": false,
+      "trigger": null,
+      "arrives_month": null,
+      "effect": null
+    },
+    {
+      "id": "solstice_repaint_notice",
+      "title": "Solstice Repaint Notice",
+      "body": "All aircraft operated during summer solstice must be painted one (1) color brighter. 'Brighter' is determined by The Agency.",
+      "active_months": [6],
+      "mechanical": false,
+      "trigger": null,
+      "arrives_month": null,
+      "effect": null
+    },
+    {
+      "id": "cpl_theory_leap_year_amendment",
+      "title": "CPL Theory Amendment (Leap Year Only)",
+      "body": "The CPL(A) theory exam will include one (1) question on frog husbandry. The correct answer is known only to The Agency.",
+      "active_months": "all",
+      "mechanical": false,
+      "trigger": null,
+      "arrives_month": null,
+      "effect": null
+    },
+    {
+      "id": "goodwill_clause",
+      "title": "Goodwill Clause",
+      "body": "Every 14th flight must be declared as 'a goodwill gesture to birds.' Failure to do so may result in birds being declared goodwill gestures to you.",
+      "active_months": "all",
+      "mechanical": false,
+      "trigger": null,
+      "arrives_month": null,
+      "effect": null
+    }
+  ],
+  "arrival": {
+    "min_days_between": 5,
+    "max_days_between": 10
+  }
+}

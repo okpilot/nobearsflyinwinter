@@ -1,0 +1,52 @@
+{
+  "letterhead": {
+    "header_line_1": "THE AGENCY",
+    "header_line_2": "Office of Declarations and Compliance",
+    "reference_prefix": "Reference: ",
+    "sign_off": "Kind regards,",
+    "signatory": "Regional Deputy Assistant Under-Secretary Borko"
+  },
+  "cold_open_letter": {
+    "reference_code": "DTO-INIT-01 / Provisional",
+    "salutation": "Dear YOUR NAME HERE,",
+    "body": [
+      "Your provisional DTO acknowledgment has been received pending submission of Form 14-B, Form 14-C, Form 14-C-revised, and a Declaration of Emotional Readiness (Form 14-C-revised-final-v2-FINAL).",
+      "Your application will be processed within 6\u201318 months.",
+      "You may commence operations immediately at your own risk."
+    ]
+  },
+  "backstory_flavor": "You used to work at another DTO. The aircraft was not well maintained. You crashed, a little bit. The insurance paid out. Your friend Dario has a C152 he'll lease you. You found a small grass strip that'll rent you hangar space. The rest is up to you.",
+  "audit_line": "Mr. or Ms. Here, I note you have failed to complete Field 2-A of Form DTO-Init-01. Your legal operating name has been 'Your Name Here' for the entire fiscal year. This is a Category-4 administrative irregularity. Please submit a name now or I will assign one.",
+  "assigned_player_names": [
+    "Francis McAirplane",
+    "Janez Flyman",
+    "Captain Average",
+    "Pilot Steve",
+    "The Aviator (Generic)"
+  ],
+  "assigned_dto_names": [
+    "Generic DTO #4471",
+    "Air Places Flight Training",
+    "SkyHigh Academy (Please Do Not Sue)",
+    "Another Flight School"
+  ],
+  "reg_arrival_headers": [
+    "The Agency wishes to advise.",
+    "The Agency has issued a notice.",
+    "A clarification has been deemed necessary.",
+    "The following directive supersedes no prior directive.",
+    "Please retain this notice for your records and theirs."
+  ],
+  "dismissal_acknowledgements": [
+    "Receipt acknowledged.",
+    "Noted. Filed.",
+    "Acknowledged. The Agency has been notified of your acknowledgment.",
+    "Understood. The Agency does not regret informing you.",
+    "Duly dismissed."
+  ],
+  "maintenance_flavor": {
+    "cheap": "They know what a screwdriver is.",
+    "standard": "They know which end of the screwdriver to use.",
+    "premium": "They know there are different kinds of screwdrivers."
+  }
+}

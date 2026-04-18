@@ -1,0 +1,30 @@
+{
+  "note": "Traits are assigned on application. named_kevin is derived from first_name == 'Kevin', not rolled. Others roll independently via spawn_weight.",
+  "traits": [
+    {
+      "id": "likes_bears",
+      "label": "Expresses favorable opinions regarding bears.",
+      "spawn_weight": 0.30,
+      "derived_from_name": false,
+      "mechanical": true,
+      "triggers_reg": "winter_bear_advisory"
+    },
+    {
+      "id": "named_kevin",
+      "label": "Documentation-adjacent nominal condition.",
+      "spawn_weight": null,
+      "derived_from_name": true,
+      "name_match": "Kevin",
+      "mechanical": true,
+      "triggers_reg": "kevin_documentation_requirement"
+    },
+    {
+      "id": "small_stature",
+      "label": "Below compact-pilot threshold.",
+      "spawn_weight": 0.20,
+      "derived_from_name": false,
+      "mechanical": false,
+      "triggers_reg": null
+    }
+  ]
+}

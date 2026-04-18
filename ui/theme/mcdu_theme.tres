@@ -1,0 +1,25 @@
+[gd_resource type="Theme" load_steps=3 format=3]
+
+[ext_resource type="FontFile" path="res://assets/fonts/JetBrainsMono-Regular.ttf" id="1_font_regular"]
+[ext_resource type="FontFile" path="res://assets/fonts/JetBrainsMono-Bold.ttf" id="2_font_bold"]
+
+[resource]
+default_font = ExtResource("1_font_regular")
+default_font_size = 14
+Label/colors/font_color = Color(0.659, 0.788, 0.659, 1)
+Label/fonts/font = ExtResource("1_font_regular")
+Label/font_sizes/font_size = 14
+RichTextLabel/colors/default_color = Color(0.659, 0.788, 0.659, 1)
+RichTextLabel/fonts/normal_font = ExtResource("1_font_regular")
+RichTextLabel/fonts/bold_font = ExtResource("2_font_bold")
+RichTextLabel/font_sizes/normal_font_size = 14
+Button/colors/font_color = Color(0.842, 0.596, 0.129, 1)
+Button/colors/font_hover_color = Color(1, 0.729, 0.18, 1)
+Button/colors/font_pressed_color = Color(0.659, 0.788, 0.659, 1)
+Button/colors/font_disabled_color = Color(0.4, 0.45, 0.4, 1)
+Button/fonts/font = ExtResource("2_font_bold")
+Button/font_sizes/font_size = 14
+CheckBox/colors/font_color = Color(0.659, 0.788, 0.659, 1)
+CheckBox/colors/font_hover_color = Color(1, 0.729, 0.18, 1)
+CheckBox/fonts/font = ExtResource("1_font_regular")
+CheckBox/font_sizes/font_size = 14

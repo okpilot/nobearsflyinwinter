@@ -1,0 +1,28 @@
+{
+  "note": "Kevin is weighted. When generating a student, roll kevin_probability first; on hit, first_name = 'Kevin'. Otherwise draw uniformly from first_names_pool.",
+  "kevin_probability": 0.15,
+  "first_names_pool": [
+    "Marko", "Ana", "Luka", "Petra", "Janez", "Maja", "Nejc", "Ema",
+    "Tadej", "Špela", "Borut", "Nina", "Matej", "Katja", "Primož", "Tina",
+    "Aleksander", "Jelena", "Miloš", "Branka", "Dario", "Ivana",
+    "Hans", "Greta", "Dimitri", "Ingrid", "Bartłomiej", "Agnieszka",
+    "Giorgio", "Fiorella", "Bogdan", "Mirela",
+    "Francis", "Steve", "Doreen", "Reginald", "Beverly", "Colin"
+  ],
+  "last_names_pool": [
+    "Ferrari", "Novak", "Horvat", "Kovač", "Krajnc", "Zupančič",
+    "Petrič", "Žagar", "Hribar", "Kranjc", "Oblak", "Medved",
+    "Schneider", "Weber", "Kovács", "Tóth", "Nowak", "Kowalski",
+    "Rossi", "Bianchi", "Jovanović", "Popović", "Volkov", "Sokolov",
+    "McAirplane", "Flyman", "Average", "Loopworth", "Halfmast",
+    "(Redacted)", "Of-Lmaobreg"
+  ],
+  "first_student_override": {
+    "first_name": "Marko",
+    "last_name": "Ferrari",
+    "flavor": "Claims to be distantly related to Enzo. Definitely isn't.",
+    "goal": "ppl_a_sep_l",
+    "availability": "weekends",
+    "tuition": 8500
+  }
+}

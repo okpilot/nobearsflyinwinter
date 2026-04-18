@@ -1,0 +1,27 @@
+{
+  "starting_cash": 11347,
+  "dto_declaration_fee": 1500,
+  "monthly": {
+    "dario_lease": 800,
+    "hangar_rent": 300,
+    "insurance": 400,
+    "maintenance_cheap": 200,
+    "maintenance_standard": 500,
+    "maintenance_premium": 1200
+  },
+  "per_flight": {
+    "fuel": 60
+  },
+  "tuition": {
+    "ppl_a_sep_l": 8500
+  },
+  "agency": {
+    "kevin_doc_fee": 50,
+    "kevin_doc_processing_days": 1,
+    "kevin_unfiled_rep_penalty": -2,
+    "kevin_unfiled_grace_days": 30
+  },
+  "bankruptcy": {
+    "grace_days": 7
+  }
+}
