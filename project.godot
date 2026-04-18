@@ -1,5 +1,5 @@
 ; Engine configuration file.
-; Godot 4.4 — NO BEARS FLY IN WINTER
+; Godot 4.6 — NO BEARS FLY IN WINTER
 ;
 ; This file is loaded by the engine on project open. Human-readable.
 ; Sasha: if something broke, look here first — paths, autoloads, display.
@@ -11,7 +11,7 @@ config_version=5
 config/name="No Bears Fly In Winter"
 config/description="A flight school tycoon game. Avoid bears in winter."
 run/main_scene="res://scenes/Main.tscn"
-config/features=PackedStringArray("4.4", "Forward Plus")
+config/features=PackedStringArray("4.6", "Forward Plus")
 config/icon="res://icon.svg"
 
 [autoload]

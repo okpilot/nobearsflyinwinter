@@ -137,7 +137,7 @@ func _start_header() -> void:
 	var line2: String = letterhead.get("header_line_2", "Office of Declarations and Compliance")
 
 	var body := "[center][b]%s[/b]\n%s\n\nReference: %s[/center]" % [line1, line2, ref_code]
-	_header.finished.connect(_on_header_finished, CONNECT_ONE_SHOT)
+	_header.typewriter_finished.connect(_on_header_finished, CONNECT_ONE_SHOT)
 	_header.type_text(body)
 
 func _on_header_finished() -> void:
@@ -162,7 +162,7 @@ func _start_letter() -> void:
 		composed += "%s\n\n" % line
 	composed += "%s\n[b]%s[/b]" % [sign_off, signatory]
 
-	_letter_body.finished.connect(_on_letter_finished, CONNECT_ONE_SHOT)
+	_letter_body.typewriter_finished.connect(_on_letter_finished, CONNECT_ONE_SHOT)
 	_letter_body.type_text(composed)
 
 func _on_letter_finished() -> void:

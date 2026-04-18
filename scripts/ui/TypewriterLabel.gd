@@ -8,7 +8,7 @@ extends RichTextLabel
 # character is revealed; callers can connect to that before offering an
 # ACKNOWLEDGE button.
 
-signal finished
+signal typewriter_finished
 
 @export var char_delay: float = 0.035
 
@@ -39,7 +39,7 @@ func skip_to_end() -> void:
 	_revealed = _target_chars
 	_running = false
 	set_process(false)
-	finished.emit()
+	typewriter_finished.emit()
 
 func is_running() -> bool:
 	return _running
@@ -53,4 +53,4 @@ func _process(delta: float) -> void:
 	if _revealed >= _target_chars:
 		_running = false
 		set_process(false)
-		finished.emit()
+		typewriter_finished.emit()

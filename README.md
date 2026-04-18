@@ -15,7 +15,7 @@ See `MVP_SPEC.md` for the full v0.1 brief, `IDEAS_BACKLOG.md` for what's parked,
 
 ## Requirements
 
-- **Godot 4.4** (stable)
+- **Godot 4.6** (stable)
 - Windows primary. Linux/Mac builds are a bonus, not a blocker.
 
 ## Run it
